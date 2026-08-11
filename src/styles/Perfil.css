@@ -1,0 +1,187 @@
+.perfil-container {
+    min-height: 100vh;
+    width: 100%;
+    background: #f5f7fb;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* ===== CONTENIDO FULL WIDTH ===== */
+.perfil-content {
+    width: 100%;
+    height: 100%;
+    padding: clamp(1rem, 2vw, 2rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* ===== HEADER FULL WIDTH ===== */
+.perfil-header {
+    width: 100%;
+    background: white;
+    border-radius: 18px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+/* ===== AVATAR ===== */
+.perfil-avatar-large {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 1.8rem;
+    font-weight: bold;
+
+    flex-shrink: 0;
+}
+
+/* ===== INFO ===== */
+.perfil-info h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    color: #111827;
+}
+
+.perfil-info .role {
+    margin-top: 0.3rem;
+    color: #6b7280;
+}
+
+/* ===== LAYOUT PRINCIPAL FULL ===== */
+.perfil-display,
+.perfil-form {
+    width: 100%;
+    flex: 1;
+
+    background: white;
+    border-radius: 18px;
+    padding: 2rem;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eee;
+}
+
+/* ===== SECCIONES ===== */
+.perfil-section {
+    margin-bottom: 2rem;
+}
+
+.perfil-section h2 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+/* ===== INFO GRID ===== */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.info-item {
+    background: #f9fafb;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #eee;
+}
+
+/* ===== BOTÓN EDITAR ===== */
+.btn-edit {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-edit:hover {
+    transform: translateY(-2px);
+}
+
+/* ===== FORM FULL WIDTH ===== */
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    background: #fafafa;
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6366f1;
+    background: white;
+}
+
+/* ===== BOTONES ===== */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn-save,
+.btn-cancel {
+    flex: 1;
+    padding: 1rem;
+
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-save {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+}
+
+.btn-cancel {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+/* ===== RESPONSIVE REAL ===== */
+@media (max-width: 768px) {
+    .perfil-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+}

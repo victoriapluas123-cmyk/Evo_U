@@ -1,0 +1,220 @@
+.dashboard-docente-container {
+    min-height: 100vh;
+    background: #f6f7fb;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* ===== LAYOUT PRINCIPAL ===== */
+.dashboard-layout {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: clamp(1rem, 2vw, 2rem);
+}
+
+/* ===== HEADER MÁS REAL ===== */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.dashboard-header h1 {
+    font-size: clamp(1.5rem, 2vw, 2.3rem);
+    color: #111827;
+    margin: 0;
+}
+
+.dashboard-header p {
+    color: #6b7280;
+    margin: 0;
+}
+
+/* ===== GRID PRINCIPAL ===== */
+.dashboard-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* ===== STATS MÁS MODERNAS ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.stat-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    border: 1px solid #eee;
+    transition: 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.stat-card.highlight {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border: none;
+}
+
+.stat-icon {
+    font-size: 1.8rem;
+    background: rgba(0, 0, 0, 0.05);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.stat-card.highlight .stat-icon {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.stat-info h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.stat-info p {
+    margin: 0;
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+/* ===== ACCIONES MÁS LIMPIAS ===== */
+.quick-actions {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    border: 1px solid #eee;
+}
+
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.action-btn {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    border-color: #6366f1;
+    background: #f8faff;
+    transform: translateY(-2px);
+}
+
+.btn-icon {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 0.4rem;
+}
+
+/* ===== PENDING MÁS MODERNO ===== */
+.pending-section {
+    background: linear-gradient(135deg, #ff7a45, #ff4d6d);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+/* ===== TASKS TIPO LISTA MODERNA ===== */
+.tasks-summary {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid #eee;
+}
+
+.tasks-list {
+    display: grid;
+    gap: 1rem;
+}
+
+.task-summary-item {
+    background: #fafafa;
+    border: 1px solid #eee;
+    padding: 1.2rem;
+    border-radius: 14px;
+    transition: 0.2s;
+}
+
+.task-summary-item:hover {
+    background: white;
+    border-color: #6366f1;
+}
+
+.task-summary-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.task-course {
+    background: #6366f1;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+}
+
+/* ===== RESPONSIVE REAL ===== */
+
+/* tablets */
+@media (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .actions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+
+    .stats-grid,
+    .actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .task-summary-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+/* ultra wide */
+@media (min-width: 1600px) {
+    .dashboard-layout {
+        max-width: 1500px;
+    }
+}

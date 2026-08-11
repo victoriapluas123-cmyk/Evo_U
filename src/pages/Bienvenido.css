@@ -1,0 +1,292 @@
+/* Estilos para la página Bienvenido */
+
+.bienvenido-student-container {
+    min-height: 100vh;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+}
+
+.bienvenido-student-card {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 2rem;
+}
+
+.bienvenido-card h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.75rem;
+    color: #24303f;
+    font-weight: 700;
+}
+
+.bienvenido-card h2 {
+    margin: 0 0 1rem;
+    font-size: 1.15rem;
+    color: #556571;
+    font-weight: 600;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.user-meta h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.75rem;
+    color: #24303f;
+}
+
+.user-meta .muted {
+    color: #999;
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.primary-button {
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #667eea;
+}
+
+.stat-label {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.local-nav {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.nav-button {
+    padding: 0.75rem 1.5rem;
+    background: none;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.nav-button.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: transparent;
+}
+
+.card-body {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.section-title {
+    margin-top: 0;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.course-card {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+}
+
+.course-title {
+    font-weight: bold;
+    color: #333;
+}
+
+.course-progress {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 8px;
+    background: #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.progress-label {
+    font-size: 0.9rem;
+    color: #999;
+    min-width: 35px;
+}
+
+.tasks-list,
+.messages-list,
+.notes-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item,
+.message-item,
+.note-item {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+}
+
+.task-title,
+.message-from,
+.note-title {
+    font-weight: bold;
+    color: #333;
+}
+
+.task-due,
+.message-text,
+.note-content {
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+}
+
+.note-date {
+    color: #999;
+    font-size: 0.85rem;
+}
+
+.user-avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #e9f5ea;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #2f6b2f;
+    box-shadow: 0 4px 12px rgba(47, 107, 47, 0.06);
+}
+
+.user-name {
+    font-size: 1.1rem;
+    color: #24303f;
+    font-weight: 600;
+}
+
+.bienvenido-actions {
+    margin-top: 1.25rem;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Botón principal (cerrar sesión) */
+.logout-button {
+    padding: 0.9rem 1.25rem;
+    border-radius: 0.6rem;
+    border: none;
+    background: #6b2b90;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    box-sizing: border-box;
+    min-width: 160px;
+}
+
+/* Botón secundario estilizado */
+.secondary-button {
+    padding: 0.85rem 1.1rem;
+    border-radius: 0.6rem;
+    border: 1px solid rgba(37, 45, 54, 0.08);
+    background: #fff;
+    color: #24303f;
+    cursor: pointer;
+    min-width: 140px;
+}
+
+/* Mensajes pequeños */
+.small-note {
+    margin-top: 0.75rem;
+    color: #7a8a93;
+    font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .bienvenido-card {
+        padding: 1.25rem;
+    }
+
+    .user-avatar {
+        width: 56px;
+        height: 56px;
+    }
+
+    .logout-button,
+    .secondary-button {
+        min-width: 100%;
+    }
+}
